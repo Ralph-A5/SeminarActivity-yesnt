@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guestbook Tests</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>body{max-width:800px;margin:2rem auto;padding:1rem;background:#fff}</style>
+</head>
+<body>
+  <h1>Guestbook Test Harness</h1>
+  <p id="status">Running tests...</p>
+
+  <div class="entry-form">
+    <input type="text" id="nameInput" placeholder="Your Name">
+    <textarea id="learnInput" placeholder="What is one thing you learned today?"></textarea>
+    <button id="submitBtn">Sign Guestbook</button>
+  </div>
+
+  <ul id="guest-list"></ul>
+
+  <script src="../javascript/app.js"></script>
+  <script src="../javascript/tests.js"></script>
+</body>
+</html>
