@@ -40,5 +40,3 @@ Extending the project
 
 Notes
 - The original page has been archived at `originals/index.original.html` to preserve the initial implementation.
-
-If you want, I can commit these changes to git and create a concise commit message.
